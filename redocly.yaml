@@ -1,0 +1,9 @@
+extends:
+  - recommended
+
+apis:
+  v1:
+    root: docs/api/openapi.yaml
+
+rules:
+  no-server-example.com: off
